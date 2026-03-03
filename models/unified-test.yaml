@@ -1,0 +1,7 @@
+name: unified test
+source: unified-content-schema
+type: custom
+customQuery:
+  name: Sheet1
+  type: sheet
+primaryKey: identity_id
